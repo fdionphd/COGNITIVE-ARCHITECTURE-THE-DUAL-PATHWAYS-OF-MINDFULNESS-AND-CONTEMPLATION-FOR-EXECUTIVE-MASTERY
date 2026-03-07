@@ -3,7 +3,7 @@
 > Research Paper
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18398713.svg)](https://doi.org/10.5281/zenodo.18398713) 
-[![Author](https://img.shields.io/badge/Author-F._Dion%2C_Ph.D.-blue)](https://www.fdion.phd/)
+[![Author](https://img.shields.io/badge/Author-Dion_Fryson%2C_PhD-blue)](https://www.fdion.phd/)
 
 ---
 
@@ -49,7 +49,7 @@ Find the full compilation with [Quantum Mindfulness: Explained (5 book series)](
 ## 📜 Citation
 If you use this work, please cite it as:
 
-> F. Dion, Ph.D. (2023). *COGNITIVE ARCHITECTURE: THE DUAL PATHWAYS OF MINDFULNESS AND CONTEMPLATION FOR EXECUTIVE MASTERY*. TUOS Press. https://doi.org/10.5281/zenodo.18398713
+> Dion Fryson, Ph.D. (2023). *COGNITIVE ARCHITECTURE: THE DUAL PATHWAYS OF MINDFULNESS AND CONTEMPLATION FOR EXECUTIVE MASTERY*. TUOS Press. https://doi.org/10.5281/zenodo.18398713
 
 ---
 

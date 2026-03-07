@@ -2,7 +2,7 @@
 **White Paper Series: Advanced Human Capital Development**  
 **Date:** October 2023  
 **Distribution:** Executive Leadership, HR Strategy, Organizational Development  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
 ---
 ## Executive Summary
@@ -219,4 +219,4 @@ The integrated leader does not merely survive the storm; they become the eye of 
 *This white paper is adapted from [Mindfulness and Contemplation](https://doi.org/10.5281/zenodo.18398711) and expanded for industry application.*
 
 **Formal Citation:**
-F. Dion, Ph.D. (2023). *COGNITIVE ARCHITECTURE: THE DUAL PATHWAYS OF MINDFULNESS AND CONTEMPLATION FOR EXECUTIVE MASTERY*. TUOS Press. https://doi.org/10.5281/zenodo.18398713
+Dion Fryson, Ph.D. (2023). *COGNITIVE ARCHITECTURE: THE DUAL PATHWAYS OF MINDFULNESS AND CONTEMPLATION FOR EXECUTIVE MASTERY*. TUOS Press. https://doi.org/10.5281/zenodo.18398713
